@@ -1,54 +1,26 @@
 .card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
   padding: 16px;
-  border: 1px solid #dddddd;
-  border-radius: 8px;
   background: #ffffff;
-  width: 180px;
-  font-family: ヒラギノ丸ゴ ProN W4, Hiragino Maru Gothic ProN, メイリオ, Meiryo, sans-serif;
-
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  transition: box-shadow 0.2s;
 }
-
-.name {
-  font-size: 18px;
-  font-weight: bold;
-  margin: 0 0 8px 0;
-  font-family: ヒラギノ丸ゴ ProN W4, Hiragino Maru Gothic ProN, メイリオ, Meiryo, sans-serif;
-  
-}
-
-.price {
-  color: #e8500e;
-  font-size: 16px;
-  margin: 0 0 4px 0;
-}  
-
-.stock {
-  color: rgb(7, 0, 0);
-  font-size: 14px;
-  margin: 0;
-}  
-
 .card:hover {
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);  /* 影を付ける */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
-
-.button {
-  margin-top: 12px;
-  padding: 8px 12px;
-  border: none;
-  border-radius: 6px;
-  background: #2563eb;
-  color: #ffffff;
-  cursor: pointer;
-  
+.name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  font-size: 16px;
 }
-
-.button:hover {
-  background: #1d4ed8;  /* 乗せると少し濃い青に */
-}
-
-.soldOut {
-  background-color:#f45742f5;
-  border: 1px solid #e8290e;   /* 太さ・種類・色の3点セット */
-  border-radius: 15px;
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
 }
