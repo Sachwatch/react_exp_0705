@@ -19,6 +19,7 @@ function ProductCard({ name, price, stock, category }) {
       <button className={styles.button}>
         <Heart />
         <Pencil size={15} /> 編集
+      </button>
     </div>
   );
 }
