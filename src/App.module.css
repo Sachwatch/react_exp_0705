@@ -1,0 +1,7 @@
+.list {
+  display: flex;        /* 横並びにする */
+  flex-wrap: wrap;      /* はみ出たら折り返す */
+  gap: 10px;            /* ギャップでスペースをあける */
+  padding: 16px;
+  justify-content: center;
+}
